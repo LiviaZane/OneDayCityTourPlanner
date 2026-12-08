@@ -1,0 +1,5 @@
+In afara de lucrul pe calculator local, pentru postare pe hub docker, se acceseaza:
+
+https://hub.docker.com/
+
+conectare/autorizare cu contul de GitHub ...LiviaZane.

@@ -1,0 +1,36 @@
+
+Aiven....pentru MySQL
+
+
+https://aiven.io/
+
+Login cu:  email si parola consacrata
+
+
+Se selecteaza baza de date creata (mysql-10f61a7), apoi se da Quick connect, pentru comanda de connectare;
+ 
+mysql --user --password= --host mysql-10f61a7-livia-7474.g.aivencloud.com --port 20530 defaultdb
+
+
+se da comanda de mai sus intr-o fereastra cmd
+
+apoi din fereastra, dupa ce apare prompterul mysql, se da orice comanda sql...ex:
+
+select * from attraction;
+
+
+
+
+
+
+Render....pentru containerele Docker
+
+https://dashboard.render.com/
+
+
+Login cu contul de GitHub ....LiviaZane
+
+se vad cele 2 containere....
+pentru gazduire containere noi, pe +New - Web Service - Deploy an existing image from a registry - Next ....
+...si se da calea unde se gaseste containerul...in cazul meu hub.docker.io/attraction.api sau hub.docker.io/chatbot.api
+

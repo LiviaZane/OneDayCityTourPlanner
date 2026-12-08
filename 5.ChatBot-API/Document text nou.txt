@@ -1,0 +1,26 @@
+Ruby download/install
+https://rubyinstaller.org/downloads/
+Verificare instalare cu ruby -v
+
+Pentru instalare biblioteci necesare:
+gem install sinatra     ..... pentru web app...ca Springboot pentru java, Play pentru Scala..
+gem install rackup      ... server de web ....ca Apache, IIS
+
+
+Se porneste aplicatia cu:
+ruby chatborAPI.rb -e production
+
+
+se apleleaza in browser cu:
+http://localhost:4567/fit/all     ..... pentru toate cuvintele din cele doua dictionare
+http://localhost:4567/fit?phrase=no%20museums   .......in loc de no museums, orice fraza in care sa existe cel putin doua cuvinte, cate unul din cele doua dictionare firstWords si secondWords
+
+
+
+
+
+....ramaneruland in fereastra cmd.....din care se iese cu Ctrl C
+
+
+
+

@@ -1,0 +1,10 @@
+# Routes
+# This file defines all application routes (Higher priority routes first)
+# https://www.playframework.com/documentation/latest/ScalaRouting
+# ~~~~
+
+GET     /attractions                      controllers.AttractionController.getAll
+GET     /attractions/:id                  controllers.AttractionController.getById(id: Int)
+POST    /attractions/add                  controllers.AttractionController.add
+PUT     /attractions/update/:id           controllers.AttractionController.update(id: Int)
+DELETE  /attractions/delete/:id           controllers.AttractionController.delete(id: Int)
